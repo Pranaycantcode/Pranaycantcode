@@ -52,6 +52,7 @@
 - The TRIIBE Missing Layer Page | [Live](https://www.triibe.org/the-missing-layer) |
 - The TRIIBE 2027 Summit Page | [Live](https://www.triibe.org/summit) |
 - The TRIIBE Blog Page | [Live](https://www.triibe.org/blog) |
+- The TRIIBE Ventures Page | [Live](https://www.triibe.org/ventures) |
 - A slow but gradual integration with Backend. Stay Tuned.
 
 ---
