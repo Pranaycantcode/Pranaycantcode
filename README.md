@@ -54,6 +54,7 @@
 - The TRIIBE Blog Page | [Live](https://www.triibe.org/blog) |
 - The TRIIBE Ventures Page | [Live](https://www.triibe.org/ventures) |
 - A slow but gradual integration with Backend. Stay Tuned.
+- Have a look at the latest TRIIBE Ventures page | [Live](https://www.triibeventures.com/) |
 
 ---
 
